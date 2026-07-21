@@ -1,0 +1,36 @@
+# PDFs, manuscripts, and personal documents
+*.pdf
+
+# Excel binary files
+*.xlsx
+
+# Old PCoA plots (superseded by Nature-style outputs in /figures/)
+PCoA_combined.png
+PCoA_phoC.png
+PCoA_phoD.png
+PCoA_pqqC.png
+
+# Old analysis script
+pcoa_analysis.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# R cache
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS files
+.DS_Store
+Thumbs.db
+~$*
+
+# IDE
+.vscode/
+.idea/
+
+# Unrelated data files
+fraction_quality.csv
